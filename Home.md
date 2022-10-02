@@ -23,8 +23,9 @@ And for each list element we will pass an object as a props and in this object w
 # 2.What problems / warnings are there with code?
 
 ### 1) 
-## import PropTypes from 'prop-types'; 
-Props type is use for validation is we pass the wrong value then it us give us a warning 
+`import PropTypes from 'prop-types'; `
+
+Props type is use for validation is we pass the wrong value then it us give us a warning.
 
 `WrappedSingleListItem.propTypes = {`
 
@@ -40,3 +41,11 @@ Props type is use for validation is we pass the wrong value then it us give us a
 
 For example , in index we can only pass numbers, in isSelected we can only pass boll values , in onClickHandler we can only pass function., in text we can proved only string values. 
 If we try to provide any other value instead of these  then it will give us a warning and wherever isRequied is used then it will necessary to pass those value otherwise this will also give us an warning.
+
+### 2)
+
+When we click on any item it will change the background colour of all the items instead of only change the background colour  of the selected item.
+
+<img width="122" alt="changedcolour" src="https://user-images.githubusercontent.com/70855810/193451321-ef1ce071-f971-4baf-aa17-8b6f0f80fde0.png">
+ 
+

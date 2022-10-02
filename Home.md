@@ -46,6 +46,26 @@ If we try to provide any other value instead of these  then it will give us a wa
 
 When we click on any item it will change the background colour of all the items instead of only change the background colour  of the selected item.
 
-<img width="122" alt="changedcolour" src="https://user-images.githubusercontent.com/70855810/193451321-ef1ce071-f971-4baf-aa17-8b6f0f80fde0.png">
+<img width="143" alt="1" src="https://user-images.githubusercontent.com/70855810/193451637-5bd19b29-afee-43ae-840d-0e03eac121b8.png">
+
  
+
+# 3) Please fix, optimize, and/or modify the component as much as you think is necessary.
+**To only change the background color of the selected item to green we have to make the following changes:**
+
+We will change the `isSelected.prototype.bool` to `isSelected.prototype.number`.
+
+And will change the following condition.
+
+ `style={{ backgroundColor: (isSelected === index) ? 'green' : 'red'}}`
+
+So, instead of just changing colour of all the values if there is selected index value is present apart from NULL.
+We will make the condition so that it will check the value of the isSelected with the index value , so that it will change the colour of only that item , which has the same index as isSelected. And we will get the following result if we click on second item.
+
+<img width="122" alt="changedcolour" src="https://user-images.githubusercontent.com/70855810/193451596-a0cacf9a-f6d3-4ba7-b005-ae13313297dc.png">
+
+
+
+
+
 
